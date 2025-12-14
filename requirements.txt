@@ -1,0 +1,4 @@
+pyrogram
+ffmpeg-python
+pymongo
+python-dotenv
